@@ -14,10 +14,11 @@ Al usar la opción "Extraer traducción" se creara un archivo .hjson y se nos ab
 
 ![image](https://github.com/user-attachments/assets/3f89e539-b0c7-41f8-8f6c-700cfafabb02)
 
-
-![3- Archivo de localización usando extraer traducción](https://github.com/user-attachments/assets/d70cb7a0-c095-46fe-ae11-50518d95341b)
-
 ## Empezando la traducción
+Muy bien para este paso vamos a necesitar una herramienta que nos facilite la edicion del archivo si bien puede ser Visual Studio o si quieres algo más sencillo seria Notepad ++ (lo recomiendo si no has editado un archivo de terraria antes) o simplemente editarlo desde el bloc de notas
+
+abriremos el archivo de localización y veremos algo parecido a esto, no te asustes te explicaremos como manejarte, no es dificil
+![3- Archivo de localización usando extraer traducción](https://github.com/user-attachments/assets/d70cb7a0-c095-46fe-ae11-50518d95341b)
 
 ## Añadiendo una traducción
 Una vez que hayas completado el paso anterior, lo siguiente es agregar la traducción al proyecto.
