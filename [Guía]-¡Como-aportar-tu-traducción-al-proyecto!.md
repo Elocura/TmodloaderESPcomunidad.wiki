@@ -15,7 +15,10 @@ Al usar la opción "Extraer traducción" se creara un archivo .hjson y se nos ab
 ![image](https://github.com/user-attachments/assets/3f89e539-b0c7-41f8-8f6c-700cfafabb02)
 
 ## Empezando la traducción
-Muy bien para este paso vamos a necesitar una herramienta que nos facilite la edicion del archivo si bien puede ser Visual Studio o si quieres algo más sencillo seria Notepad ++ (lo recomiendo si no has editado un archivo de terraria antes) o simplemente editarlo desde el bloc de notas
+Para editar este archivo, necesitas una herramienta de edición de texto. Algunas opciones recomendadas son:
+*Visual Studio Code (más completo, ideal si ya tienes un poco de experiencia editando archivos de Terraria).
+*Notepad++ (más simple, ideal si es tu primera vez editando archivos de Terraria).
+*Bloc de notas (funciona, pero no es tan cómodo).
 
 abriremos el archivo de localización y veremos algo parecido a esto, no te asustes te explicaremos como manejarte, no es dificil
 ![3- Archivo de localización usando extraer traducción](https://github.com/user-attachments/assets/d70cb7a0-c095-46fe-ae11-50518d95341b)
@@ -24,7 +27,7 @@ para entender la localización debemos tener en cuenta que se puede cambiar y qu
 
 ![image](https://github.com/user-attachments/assets/f3c8e6da-5fe6-4c91-81da-078eb635577e)
 
-esos brackets que ves ahi: {} 
+esos brackets que ves ahí: {} no se borran ni se cambian tampoco lo que esta antes de un paréntesis
 
 
 ## Añadiendo una traducción
