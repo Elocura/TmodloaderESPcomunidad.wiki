@@ -1,12 +1,28 @@
 ## Extrayendo la traducción
 
-prueba
-![1- Lista de mods](https://github.com/user-attachments/assets/ab797656-6f16-4218-88aa-d6297b699745)
+Para extraer el archivo de traducción a un mod, debemos ir primero a "Taller", luego a "Administrar mods" y a continuación elegimos el mod que queremos hacerle la traducción.
+Primero se recomienda activarlo y luego le hacemos clic en "Información", como se muestra en la siguiente imagen.
 
-prueba
-![1- Lista de mods %25](https://github.com/user-attachments/assets/ec9974f8-eb25-4298-9287-69fff1dcc4ae)
+![1- Lista de mods -%25](https://github.com/user-attachments/assets/259fccee-52d5-419b-bb58-cca0a7f659b5)
+
+Ahora mismo tenemos 2 formas de extraer el archivo de traducción.
+En este punto vamos a referirnos a él, como "archivo de localización", para extraerlo podemos hacerlo haciéndole clic en "Extraer" o en "Extraer traducción", la segunda se recomienda más, ya que cambia el archivo al formato al idioma que tengamos en Tmodloader.
+
+En las siguientes imágenes se mostrará la diferencia del archivo al usar cualquiera de las 2 opciones:
+
+### Usando la opción de "Extraer"
+
+![2- Archivo de localización usando extraer](https://github.com/user-attachments/assets/0e5db174-c6be-4a04-8196-e090ae05ee52)
+
+### Usando la opción de "Extraer traducción"
+
+![3- Archivo de localización usando extraer traducción](https://github.com/user-attachments/assets/96c7ad36-2793-4688-9a9b-a658199a6121)
+
+La ventaja de usar la opción de "Extraer traducción", es poder ver dónde has alterado el archivo, saber qué partes todavía falta traducir y, como se mencionó también, está el hecho de que el archivo ya se cambió su nombre (paso de "en-US_Mods.moredrill" a "es-ES_Mods.moredrill") al idioma que deseas traducir, en este caso al español.
 
 ## Añadiendo una traducción
+
+
 
 ## Editando/corrigiendo una traducción existente
 
