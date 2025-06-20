@@ -59,6 +59,12 @@ Además, si el texto contiene símbolos como
 
 * Los espacios en blanco ` `
 
+Puede que sean necesarios si es una continuación de un texto.
+normalmente acompañados de unas comillas
+```hjson
+Scan: " scanned..." → Scan: " escaneado..."
+```
+
 ![image](https://github.com/user-attachments/assets/f3c8e6da-5fe6-4c91-81da-078eb635577e)
 
 
