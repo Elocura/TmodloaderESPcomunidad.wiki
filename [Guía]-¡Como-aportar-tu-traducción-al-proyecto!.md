@@ -26,10 +26,10 @@ Cuando abras el archivo .hjson, verás algo parecido a esto:
 ![3- Archivo de localización usando extraer traducción](https://github.com/user-attachments/assets/d70cb7a0-c095-46fe-ae11-50518d95341b)
 
 ¡No te asustes! Ahora te explicamos cómo leerlo y qué puedes (y no puedes) modificar.
-En el archivo verás frases en inglés y muchas líneas con símbolos como llaves {} o paréntesis (). Es importante saber esto:
+En el archivo verás frases en inglés y muchas líneas con símbolos como llaves { } o corchetes [ ]. Es importante saber esto:
 
 ## ¿Qué NO se debe cambiar?
-* Las llaves { }: Estas se usan para insertar valores como nombres de jugadores, objetos u otros datos dinámicos.
+* Las llaves { }, corchetes [ ] o símbolos raros como @ : Estas se usan principalmente para insertar valores como nombres de jugadores, objetos u otros datos dinámicos.
 ```hjson
 Down: "{0} has been defeated!" → Down: "¡{0} ha sido derrotado!"
 ```
