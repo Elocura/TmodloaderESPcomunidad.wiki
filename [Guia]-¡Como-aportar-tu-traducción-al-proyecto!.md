@@ -28,10 +28,7 @@ agarrando la localización es-ES ya editada
 
 ![image](https://github.com/user-attachments/assets/afd8b0b0-70b3-4e2f-829d-baa624153fcc)
 
-dentro de la carpeta [Localization](https://github.com/Elocura/TmodloaderESPcomunidad/tree/main/TmodloaderESPcomunidad/Localization)
-
-
-
+Dentro de la carpeta [Localization](https://github.com/Elocura/TmodloaderESPcomunidad/tree/main/TmodloaderESPcomunidad/Localization) colocamos la localización es-ES esperando la [revisión](https://github.com/Elocura/TmodloaderESPcomunidad/wiki/%5BGuia%5D-%C2%A1Como-aportar-tu-traducci%C3%B3n-al-proyecto!#revisi%C3%B3n-de-tu-aporte)
 
 ## Editando/corrigiendo una traducción existente
 
