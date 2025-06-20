@@ -27,7 +27,7 @@ Cuando abras el archivo .hjson, verás algo parecido a esto:
 En el archivo verás frases en inglés y muchas líneas con símbolos como llaves {} o paréntesis (). Es importante saber esto:
 
 ## ¿Qué NO se debe cambiar?
-* Las llaves {}: Estas se usan para insertar valores como nombres de jugadores, objetos u otros datos dinámicos.
+* Las llaves { }: Estas se usan para insertar valores como nombres de jugadores, objetos u otros datos dinámicos.
 ```hjson
 Down: "{0} has been defeated!" → Down: "¡{0} ha sido derrotado!"
 ```
