@@ -10,7 +10,7 @@ Primero se recomienda activarlo y luego le hacemos clic en "Información", como 
 Ahora mismo tenemos que extraer el archivo de traducción.
 En este punto vamos a referirnos a él, como "archivo de localización", para extraerlo podemos hacerlo haciéndole clic en "Extraer traducción".
 
-![Extracción](https://github.com/user-attachments/assets/a0b6a4cc-88cf-4fb7-9097-e1df04406c55)
+![image](https://github.com/user-attachments/assets/b8ea748c-8945-403a-840d-0ad0aedcd1cf)
 
 Al usar la opción "Extraer traducción" se creara un archivo .hjson y se nos abrira la carpeta en el que está, el cual dentro contiene todo el archivo de localización el cual nos servira para traducir el mod completo, permitiendote traducir el mod que quieras
 
