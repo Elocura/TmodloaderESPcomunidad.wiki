@@ -16,6 +16,8 @@ Al usar la opción "Extraer traducción" se creara un archivo .hjson y se nos ab
 
 ![image](https://github.com/user-attachments/assets/3f89e539-b0c7-41f8-8f6c-700cfafabb02)
 
+Como recomendación, guarda la versión en ingles para que luego se pueda comparar si el mod se actualiza
+
 ## Empezando la traducción
 Para editar este archivo, necesitas una de estas herramienta de edición de texto.
 * `Visual Studio Code` (más completo, ideal si ya tienes un poco de experiencia editando archivos de Terraria).
@@ -26,12 +28,16 @@ Cuando abras el archivo .hjson, verás algo parecido a esto:
 ![3- Archivo de localización usando extraer traducción](https://github.com/user-attachments/assets/d70cb7a0-c095-46fe-ae11-50518d95341b)
 
 ¡No te asustes! Ahora te explicamos cómo leerlo y qué puedes (y no puedes) modificar.
-En el archivo verás frases en inglés y muchas líneas con símbolos como llaves { } o corchetes [ ]. Es importante saber esto:
+En el archivo verás frases en inglés y muchas líneas con símbolos como llaves `{}` o corchetes `[]`. Es importante saber esto:
 
 ## ¿Qué NO se debe cambiar?
 Al momento de traducir, hay ciertos elementos que **no deben ser modificados**, ya que son esenciales para que la traducción funcione correctamente:
 
 * Lo que esta antes de los dos puntos `:`
+```hjson
+Talk1: Hello! → Talk1: ¡Hola!
+```
+
 
 Es la clave de localización.
 Piensa en ella como una dirección o nombre de archivo interno.
