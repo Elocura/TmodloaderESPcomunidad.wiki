@@ -11,7 +11,11 @@ En este caso nos centraremos en usar la opción "Extraer traducción"
 
 ![Extracción](https://github.com/user-attachments/assets/a0b6a4cc-88cf-4fb7-9097-e1df04406c55)
 
-Al usar la opción "Extraer traducción" se creara un archivo .hjson el cual dentro contiene todo el archivo de localización el cual nos servira para traducir el mod completo, permitiendote traducir el mod que quieras
+Al usar la opción "Extraer traducción" se creara un archivo .hjson y se nos abrira la carpeta en el que está, el cual dentro contiene todo el archivo de localización el cual nos servira para traducir el mod completo, permitiendote traducir el mod que quieras
+
+![ArchivoTraducción](https://github.com/user-attachments/assets/afd8b0b0-70b3-4e2f-829d-baa624153fcc)
+
+
 ![3- Archivo de localización usando extraer traducción](https://github.com/user-attachments/assets/d70cb7a0-c095-46fe-ae11-50518d95341b)
 
 ## Empezando la traducción
@@ -20,7 +24,7 @@ Al usar la opción "Extraer traducción" se creara un archivo .hjson el cual den
 Una vez que hayas completado el paso anterior, lo siguiente es agregar la traducción al proyecto.
 Para ello, toma tu archivo de localización es-ES ya editado:
 
-![image](https://github.com/user-attachments/assets/afd8b0b0-70b3-4e2f-829d-baa624153fcc)
+![ArchivoTraducción](https://github.com/user-attachments/assets/afd8b0b0-70b3-4e2f-829d-baa624153fcc)
 
 Luego colócalo dentro de la carpeta [Localization](https://github.com/Elocura/TmodloaderESPcomunidad/tree/main/TmodloaderESPcomunidad/Localization)
 
