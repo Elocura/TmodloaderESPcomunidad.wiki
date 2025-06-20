@@ -50,7 +50,8 @@ Aquí {0} se reemplaza automáticamente por un nombre (como el de un jefe o juga
 * Las comillas `"`
 
 Todo el texto que se traduce debe permanecer dentro de comillas.
-Además, si el texto contiene símbolos como {} o [], las comillas ayudan a evitar errores de formato.
+Además, si el texto contiene símbolos como 
+`{}` o `[]`, las comillas ayudan a evitar errores de formato.
 
 ![image](https://github.com/user-attachments/assets/f3c8e6da-5fe6-4c91-81da-078eb635577e)
 
