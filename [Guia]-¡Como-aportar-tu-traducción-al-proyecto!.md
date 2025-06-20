@@ -18,9 +18,10 @@ Usando la opción de "Extraer traducción"
 
 La ventaja de usar la opción de "Extraer traducción", es poder ver dónde has alterado el archivo, saber qué partes todavía falta traducir y, como se mencionó también, está el hecho de que el archivo ya se cambió su nombre (paso de "en-US_Mods.moredrill" a "es-ES_Mods.moredrill") al idioma que deseas traducir, en este caso al español.
 
+Puede darse el caso que el desarrollador haya ocultado los recursos del mod, así que al usar la opción de "Extraer", no puedas obtener el archivo de localización.
+En ese caso, se deberá usar la opción de "Extraer traducción".
+
 ## Añadiendo una traducción
-
-
 
 ## Editando/corrigiendo una traducción existente
 
