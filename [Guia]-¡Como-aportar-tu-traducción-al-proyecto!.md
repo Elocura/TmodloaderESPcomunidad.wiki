@@ -15,7 +15,7 @@ Usando la opción de "Extraer"
 ![2- Archivo de localización usando extraer](https://github.com/user-attachments/assets/0e5db174-c6be-4a04-8196-e090ae05ee52)
 
 Usando la opción de "Extraer traducción"
-![3- Archivo de localización usando extraer traducción](https://github.com/user-attachments/assets/96c7ad36-2793-4688-9a9b-a658199a6121)
+![3- Archivo de localización usando extraer traducción](https://github.com/user-attachments/assets/d70cb7a0-c095-46fe-ae11-50518d95341b)
 
 La ventaja de usar la opción de "Extraer traducción", es poder ver dónde has alterado el archivo, saber qué partes todavía falta traducir y, como se mencionó también, está el hecho de que el archivo ya se cambió su nombre (paso de "en-US_Mods.moredrill" a "es-ES_Mods.moredrill") al idioma que deseas traducir, en este caso al español.
 
