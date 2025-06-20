@@ -23,27 +23,27 @@ Puede darse el caso que el desarrollador haya ocultado los recursos del mod, as�
 En ese caso, se deberá usar la opción de "Extraer traducción".
 
 ## Añadiendo una traducción
-Ya que el paso anterior está completo, lo que debemos hacer ahora sería agregar la traducción dentro del codigo
-agarrando la localización es-ES ya editada
+Una vez que hayas completado el paso anterior, lo siguiente es agregar la traducción al proyecto.
+Para ello, toma tu archivo de localización es-ES ya editado:
 
 ![image](https://github.com/user-attachments/assets/afd8b0b0-70b3-4e2f-829d-baa624153fcc)
 
-Dentro de la carpeta [Localization](https://github.com/Elocura/TmodloaderESPcomunidad/tree/main/TmodloaderESPcomunidad/Localization) colocamos la localización es-ES esperando la [revisión](https://github.com/Elocura/TmodloaderESPcomunidad/wiki/%5BGuia%5D-%C2%A1Como-aportar-tu-traducci%C3%B3n-al-proyecto!#revisi%C3%B3n-de-tu-aporte)
+Luego colócalo dentro de la carpeta [Localization](https://github.com/Elocura/TmodloaderESPcomunidad/tree/main/TmodloaderESPcomunidad/Localization)
+
+Y bien, solo queda esperar la [revisión](https://github.com/Elocura/TmodloaderESPcomunidad/wiki/%5BGuia%5D-%C2%A1Como-aportar-tu-traducci%C3%B3n-al-proyecto!#revisi%C3%B3n-de-tu-aporte)
 
 ## Editando/corrigiendo una traducción existente
-Esto es muy sencillo, simplemente ve al apartado [Localization](https://github.com/Elocura/TmodloaderESPcomunidad/tree/main/TmodloaderESPcomunidad/Localization) 
-apreta cualquier traducción y dentro veras unos iconos
+Esto es muy sencillo. Solo tienes que ir al apartado [Localization](https://github.com/Elocura/TmodloaderESPcomunidad/tree/main/TmodloaderESPcomunidad/Localization) 
+hacer clic en cualquier traducción, y dentro verás unos íconos como estos:
 
 ![image](https://github.com/user-attachments/assets/1d64f49e-830c-4b60-bb67-ce831cd323cc)
 
-el marcado en rojo es el que nos importa, al estar editando no deberia ser complicado manejarse ya que es casi lo mismo
-que visual studio, notepad++, o el mismo bloc de notas
-
-![image](https://github.com/user-attachments/assets/60332a4a-49e0-4e69-b0c9-c91972885c06)
-
-
-
-
-
+El ícono marcado en rojo es el que nos interesa. Al editar, no debería costarte mucho manejarte, ya que es muy similar a usar Visual Studio, Notepad++ o incluso el Bloc de notas.
 
 ## Revisión de tu aporte
+En este apartado revisamos la calidad de tu traducción y qué cosas podrían ajustarse al momento de su publicación.
+No nos importa si usas herramientas como traductores, siempre y cuando la relación entre los elementos sea coherente.
+
+Por ejemplo: si un ítem se llama Dulce helado, pero luego un NPC lo menciona como Caramelo helado, aunque signifiquen lo mismo, puede generar confusión en el jugador.
+
+Queremos evitar ese tipo de inconsistencias. Para eso estamos nosotros o cualquier usuario que detecte y corrija esos errores.
