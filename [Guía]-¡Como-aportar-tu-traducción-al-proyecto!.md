@@ -57,6 +57,8 @@ Todo el texto que se traduce debe permanecer dentro de comillas sí es que tiene
 Además, si el texto contiene símbolos como 
 `{}` o `[]`, las comillas ayudan a evitar errores de formato.
 
+* Los espacios en blanco ` `
+
 ![image](https://github.com/user-attachments/assets/f3c8e6da-5fe6-4c91-81da-078eb635577e)
 
 
