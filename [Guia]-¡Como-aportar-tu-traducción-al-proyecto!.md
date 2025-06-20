@@ -1,6 +1,6 @@
 ## Extrayendo la traducción
 
-![1- Lista de mods](https://github.com/user-attachments/assets/dd35eb72-9f4b-4a34-b0f3-6f16e05ffab6)
+![1- Lista de mods](https://github.com/user-attachments/assets/ab797656-6f16-4218-88aa-d6297b699745)
 
 ## Añadiendo una traducción
 
