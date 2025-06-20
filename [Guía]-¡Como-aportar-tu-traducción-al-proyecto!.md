@@ -34,15 +34,13 @@ En el archivo verás frases en inglés y muchas líneas con símbolos como llave
 Al momento de traducir, hay ciertos elementos que **no deben ser modificados**, ya que son esenciales para que la traducción funcione correctamente:
 
 * Lo que esta antes de los dos puntos `:`
-```hjson
-Talk1: Hello! → Talk1: ¡Hola!
-```
-
 
 Es la clave de localización.
 Piensa en ella como una dirección o nombre de archivo interno.
 No se traduce ni se toca. Solo modifica el texto a la derecha.
-
+```hjson
+Talk1: Hello! → Talk1: ¡Hola!
+```
 
 * Las llaves `{}`, corchetes `[]` y otros símbolos como `@`
 
