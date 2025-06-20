@@ -16,9 +16,9 @@ Al usar la opción "Extraer traducción" se creara un archivo .hjson y se nos ab
 
 ## Empezando la traducción
 Para editar este archivo, necesitas una herramienta de edición de texto. Algunas opciones recomendadas son:
-*Visual Studio Code (más completo, ideal si ya tienes un poco de experiencia editando archivos de Terraria).
-*Notepad++ (más simple, ideal si es tu primera vez editando archivos de Terraria).
-*Bloc de notas (funciona, pero no es tan cómodo).
+* Visual Studio Code (más completo, ideal si ya tienes un poco de experiencia editando archivos de Terraria).
+* Notepad++ (más simple, ideal si es tu primera vez editando archivos de Terraria).
+* Bloc de notas (funciona, pero no es tan cómodo).
 
 abriremos el archivo de localización y veremos algo parecido a esto, no te asustes te explicaremos como manejarte, no es dificil
 ![3- Archivo de localización usando extraer traducción](https://github.com/user-attachments/assets/d70cb7a0-c095-46fe-ae11-50518d95341b)
