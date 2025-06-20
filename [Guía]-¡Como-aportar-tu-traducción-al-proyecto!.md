@@ -57,7 +57,7 @@ Además, si el texto contiene símbolos como
 
 
 ## Añadiendo una traducción
-Una vez que hayas completado el paso anterior, lo siguiente es agregar la traducción al proyecto.
+Una vez que hayas completado tu traducción, lo siguiente es agregar la traducción al proyecto.
 Para ello, toma tu archivo de localización es-ES ya editado:
 
 ![ArchivoTraducción](https://github.com/user-attachments/assets/afd8b0b0-70b3-4e2f-829d-baa624153fcc)
