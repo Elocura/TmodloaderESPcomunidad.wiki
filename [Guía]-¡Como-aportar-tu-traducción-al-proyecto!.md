@@ -74,6 +74,8 @@ hacer clic en cualquier traducción, y dentro verás unos íconos como estos:
 
 El ícono marcado en rojo es el que nos interesa. Al editar, no debería costarte mucho manejarte, ya que es muy similar a usar Visual Studio, Notepad++ o incluso el Bloc de notas.
 
+Ten en cuenta el que no se puede cambiar
+
 ## Revisión de tu aporte
 En este apartado revisamos la calidad de tu traducción y qué cosas podrían ajustarse al momento de su publicación.
 No nos importa si usas herramientas como traductores, siempre y cuando la relación entre elementos sea coherente.
