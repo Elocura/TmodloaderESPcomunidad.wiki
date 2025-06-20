@@ -20,10 +20,20 @@ Para editar este archivo, necesitas una herramienta de edición de texto. Alguna
 * Notepad++ (más simple, ideal si es tu primera vez editando archivos de Terraria).
 * Bloc de notas (funciona, pero no es tan cómodo).
 
-abriremos el archivo de localización y veremos algo parecido a esto, no te asustes te explicaremos como manejarte, no es dificil
+Cuando abras el archivo .hjson, verás algo parecido a esto:
 ![3- Archivo de localización usando extraer traducción](https://github.com/user-attachments/assets/d70cb7a0-c095-46fe-ae11-50518d95341b)
 
-para entender la localización debemos tener en cuenta que se puede cambiar y que no:
+¡No te asustes! Ahora te explicamos cómo leerlo y qué puedes (y no puedes) modificar.
+En el archivo verás frases en inglés y muchas líneas con símbolos como llaves {} o paréntesis (). Es importante saber esto:
+
+##¿Qué NO se debe cambiar?
+* Las llaves {}: Estas se usan para insertar valores como nombres de jugadores, objetos u otros datos dinámicos.
+
+```json
+{
+  "Mods.ExampleMod.BossName": "Nombre del jefe"
+}
+
 
 ![image](https://github.com/user-attachments/assets/f3c8e6da-5fe6-4c91-81da-078eb635577e)
 
