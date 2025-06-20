@@ -1,1 +1,0 @@
-¡Bienvenido a la Wiki del proyecto "Tmodloader en español comunidad"!
