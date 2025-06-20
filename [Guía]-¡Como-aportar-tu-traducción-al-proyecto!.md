@@ -49,7 +49,7 @@ Aquí {0} se reemplaza automáticamente por un nombre (como el de un jefe o juga
 
 * Las comillas `"`
 
-Todo el texto que se traduce debe permanecer dentro de comillas.
+Todo el texto que se traduce debe permanecer dentro de comillas sí es que tiene.
 Además, si el texto contiene símbolos como 
 `{}` o `[]`, las comillas ayudan a evitar errores de formato.
 
