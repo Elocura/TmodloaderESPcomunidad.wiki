@@ -65,8 +65,6 @@ normalmente acompañados de unas comillas
 Scan: " scanned..." → Scan: " escaneado..."
 ```
 
-![image](https://github.com/user-attachments/assets/f3c8e6da-5fe6-4c91-81da-078eb635577e)
-
 
 ## Añadiendo una traducción
 Una vez que hayas completado tu traducción, lo siguiente es agregar la traducción al proyecto.
