@@ -33,7 +33,7 @@ En el archivo verás frases en inglés y muchas líneas con símbolos como llave
 {
   "Mods.ExampleMod.BossName": "Nombre del jefe"
 }
-
+```
 
 ![image](https://github.com/user-attachments/assets/f3c8e6da-5fe6-4c91-81da-078eb635577e)
 
