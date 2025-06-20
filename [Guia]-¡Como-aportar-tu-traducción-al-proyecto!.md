@@ -46,4 +46,4 @@ No nos importa si usas herramientas como traductores, siempre y cuando la relaci
 
 Por ejemplo: si un ítem se llama Dulce helado, pero luego un NPC lo menciona como Caramelo helado, aunque signifiquen lo mismo, puede generar confusión en el jugador.
 
-Queremos evitar ese tipo de inconsistencias. Para eso estamos nosotros o cualquier usuario que detecte y corrija esos errores.
+Queremos evitar ese tipo de errores. Para eso estamos nosotros o cualquier usuario que detecte y corrija esos errores.
