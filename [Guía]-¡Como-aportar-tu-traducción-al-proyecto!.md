@@ -28,12 +28,12 @@ En el archivo verás frases en inglés y muchas líneas con símbolos como llave
 
 ##¿Qué NO se debe cambiar?
 * Las llaves {}: Estas se usan para insertar valores como nombres de jugadores, objetos u otros datos dinámicos.
-
 ```hjson
-{
-  "Mods.ExampleMod.BossName": "Nombre del jefe"
-}
+"{0} has been defeated!" → "¡{0} ha sido derrotado!"
 ```
+Aquí {0} se reemplaza automáticamente por un nombre (como el de un jefe o jugador). ¡No debes borrarlo ni cambiarlo!
+
+
 
 ![image](https://github.com/user-attachments/assets/f3c8e6da-5fe6-4c91-81da-078eb635577e)
 
