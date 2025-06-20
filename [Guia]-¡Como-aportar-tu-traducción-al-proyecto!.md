@@ -6,7 +6,8 @@ Primero se recomienda activarlo y luego le hacemos clic en "Información", como 
 ![1- Lista de mods -%25](https://github.com/user-attachments/assets/259fccee-52d5-419b-bb58-cca0a7f659b5)
 
 Ahora mismo tenemos 2 formas de extraer el archivo de traducción.
-En este punto vamos a referirnos a él, como "archivo de localización", para extraerlo podemos hacerlo haciéndole clic en "Extraer" o en "Extraer traducción", la segunda se recomienda más, ya que cambia el archivo al formato al idioma que tengamos en Tmodloader.
+En este punto vamos a referirnos a él, como "archivo de localización", para extraerlo podemos hacerlo haciéndole clic en "Extraer" o en "Extraer traducción".
+La segunda opción se recomienda más, ya que cambia el archivo al formato al idioma que tengamos en Tmodloader.
 
 En las siguientes imágenes se mostrará la diferencia del archivo al usar cualquiera de las 2 opciones:
 
