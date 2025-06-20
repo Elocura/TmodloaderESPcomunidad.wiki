@@ -29,19 +29,15 @@ Cuando abras el archivo .hjson, verás algo parecido a esto:
 En el archivo verás frases en inglés y muchas líneas con símbolos como llaves { } o corchetes [ ]. Es importante saber esto:
 
 ## ¿Qué NO se debe cambiar?
-* Lo que esta antes de los dos puntos ':' es necesario para la traducción como si de un mapa se tratase
-* Las llaves { }, corchetes [ ] o símbolos raros como @ : Estas se usan principalmente para insertar valores como nombres de jugadores, objetos u otros datos dinámicos.
+* Lo que esta antes de los dos puntos `:` es necesario para la traducción como si de un mapa se tratase
+* Las llaves `{}`, corchetes `[]` o símbolos raros como @ : Estas se usan principalmente para insertar valores como nombres de jugadores, objetos u otros datos dinámicos.
 ```hjson
 Down: "{0} has been defeated!" → Down: "¡{0} ha sido derrotado!"
 ```
 Aquí {0} se reemplaza automáticamente por un nombre (como el de un jefe o jugador). ¡No debes borrarlo ni cambiarlo!
 * Las comillas "" : pueden evitar que ocurra un error por ejemplo si el texto contiene llaves o corchetes
 
-
-
 ![image](https://github.com/user-attachments/assets/f3c8e6da-5fe6-4c91-81da-078eb635577e)
-
-esos brackets que ves ahí: {} no se borran ni se cambian tampoco lo que esta antes de un paréntesis
 
 
 ## Añadiendo una traducción
