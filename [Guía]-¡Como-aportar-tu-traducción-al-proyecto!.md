@@ -20,6 +20,13 @@ Muy bien para este paso vamos a necesitar una herramienta que nos facilite la ed
 abriremos el archivo de localización y veremos algo parecido a esto, no te asustes te explicaremos como manejarte, no es dificil
 ![3- Archivo de localización usando extraer traducción](https://github.com/user-attachments/assets/d70cb7a0-c095-46fe-ae11-50518d95341b)
 
+para entender la localización debemos tener en cuenta que se puede cambiar y que no:
+
+![image](https://github.com/user-attachments/assets/f3c8e6da-5fe6-4c91-81da-078eb635577e)
+
+esos brackets que ves ahi: {} 
+
+
 ## Añadiendo una traducción
 Una vez que hayas completado el paso anterior, lo siguiente es agregar la traducción al proyecto.
 Para ello, toma tu archivo de localización es-ES ya editado:
