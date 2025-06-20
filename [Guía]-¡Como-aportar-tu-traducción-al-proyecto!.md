@@ -42,7 +42,7 @@ No se traduce ni se toca. Solo modifica el texto a la derecha.
 Talk1: Hello! → Talk1: ¡Hola!
 ```
 
-* Las llaves `{}`, corchetes `[]` y otros símbolos como `@`
+* **Las llaves `{}`, corchetes `[]` y otros símbolos como `@`**
 
 Se usan para insertar valores dinámicos, como nombres de enemigos, jugadores o estadísticas.
 No debes eliminarlos ni modificarlos.
@@ -51,13 +51,13 @@ Down: "{0} has been defeated!" → Down: "¡{0} ha sido derrotado!"
 ```
 Aquí {0} se reemplaza automáticamente por un nombre (como el de un jefe o jugador). ¡No debes borrarlo ni cambiarlo!
 
-* Las comillas `"`
+* **Las comillas `"`**
 
 Todo el texto que se traduce debe permanecer dentro de comillas sí es que tiene.
 Además, si el texto contiene símbolos como 
 `{}` o `[]`, las comillas ayudan a evitar errores de formato.
 
-* Los espacios en blanco ` `
+* **Los espacios en blanco ` `**
 
 Puede que sean necesarios si es una continuación de un texto.
 normalmente acompañados de unas comillas
