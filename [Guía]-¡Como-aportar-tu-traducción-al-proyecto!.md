@@ -33,7 +33,7 @@ En el archivo verás frases en inglés y muchas líneas con símbolos como llave
 ## ¿Qué NO se debe cambiar?
 Al momento de traducir, hay ciertos elementos que **no deben ser modificados**, ya que son esenciales para que la traducción funcione correctamente:
 
-* Lo que esta antes de los dos puntos `:`
+* **Lo que esta antes de los dos puntos `:`**
 
 Es la clave de localización.
 Piensa en ella como una dirección o nombre de archivo interno.
