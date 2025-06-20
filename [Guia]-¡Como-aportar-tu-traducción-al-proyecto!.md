@@ -32,5 +32,18 @@ Dentro de la carpeta [Localization](https://github.com/Elocura/TmodloaderESPcomu
 
 ## Editando/corrigiendo una traducción existente
 Esto es muy sencillo, simplemente ve al apartado [Localization](https://github.com/Elocura/TmodloaderESPcomunidad/tree/main/TmodloaderESPcomunidad/Localization) 
+apreta cualquier traducción y dentro veras unos iconos
+
+![image](https://github.com/user-attachments/assets/1d64f49e-830c-4b60-bb67-ce831cd323cc)
+
+el marcado en rojo es el que nos importa, al estar editando no deberia ser complicado manejarse ya que es casi lo mismo
+que visual studio, notepad++, o el mismo bloc de notas
+
+![image](https://github.com/user-attachments/assets/60332a4a-49e0-4e69-b0c9-c91972885c06)
+
+
+
+
+
 
 ## Revisión de tu aporte
