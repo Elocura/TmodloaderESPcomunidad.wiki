@@ -12,7 +12,7 @@ En este punto vamos a referirnos a él, como "archivo de localización", para ex
 
 Al usar la opción "Extraer traducción" se creara un archivo .hjson y se nos abrira la carpeta en el que está, el cual dentro contiene todo el archivo de localización el cual nos servira para traducir el mod completo, permitiendote traducir el mod que quieras
 
-![ArchivoTraducción](https://github.com/user-attachments/assets/afd8b0b0-70b3-4e2f-829d-baa624153fcc)
+![image](https://github.com/user-attachments/assets/3f89e539-b0c7-41f8-8f6c-700cfafabb02)
 
 
 ![3- Archivo de localización usando extraer traducción](https://github.com/user-attachments/assets/d70cb7a0-c095-46fe-ae11-50518d95341b)
