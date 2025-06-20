@@ -24,7 +24,8 @@ En ese caso, se deberá usar la opción de "Extraer traducción".
 
 ## Añadiendo una traducción
 Ya que el paso anterior está completo, lo que debemos hacer ahora sería agregar la traducción dentro del codigo
-agarrando la localización es-ES ya editado 
+agarrando la localización es-ES ya editado
+
 ![image](https://github.com/user-attachments/assets/afd8b0b0-70b3-4e2f-829d-baa624153fcc)
 
 
