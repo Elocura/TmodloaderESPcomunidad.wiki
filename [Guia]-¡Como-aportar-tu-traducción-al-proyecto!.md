@@ -42,8 +42,8 @@ El ícono marcado en rojo es el que nos interesa. Al editar, no debería costart
 
 ## Revisión de tu aporte
 En este apartado revisamos la calidad de tu traducción y qué cosas podrían ajustarse al momento de su publicación.
-No nos importa si usas herramientas como traductores, siempre y cuando la relación entre los elementos sea coherente.
+No nos importa si usas herramientas como traductores, siempre y cuando la relación entre elementos sea coherente.
 
 Por ejemplo: si un ítem se llama Dulce helado, pero luego un NPC lo menciona como Caramelo helado, aunque signifiquen lo mismo, puede generar confusión en el jugador.
 
-Queremos evitar ese tipo de errores. Para eso estamos nosotros o cualquier usuario que detecte y corrija esos errores.
+Queremos evitar ese tipo de errores. Para eso estamos nosotros o cualquier usuario que detecte y corrija estos errores.
