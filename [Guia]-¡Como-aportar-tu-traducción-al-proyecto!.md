@@ -22,6 +22,8 @@ La ventaja de usar la opción de "Extraer traducción", es poder ver dónde has 
 Puede darse el caso que el desarrollador haya ocultado los recursos del mod, así que al usar la opción de "Extraer", no puedas obtener el archivo de localización.
 En ese caso, se deberá usar la opción de "Extraer traducción".
 
+## Empezando la traducción
+
 ## Añadiendo una traducción
 Una vez que hayas completado el paso anterior, lo siguiente es agregar la traducción al proyecto.
 Para ello, toma tu archivo de localización es-ES ya editado:
