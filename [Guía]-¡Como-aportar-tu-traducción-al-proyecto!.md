@@ -5,7 +5,7 @@
 Para extraer el archivo de traducción a un mod, debemos ir primero a `Taller`, luego a `Administrar mods` y a continuación elegimos el **mod** que queremos hacerle la traducción.
 Primero se recomienda activarlo y luego le hacemos clic en `Información`, como se muestra en la siguiente imagen.
 
-![1- Lista de mods -%25](https://github.com/user-attachments/assets/259fccee-52d5-419b-bb58-cca0a7f659b5)
+![image](https://github.com/user-attachments/assets/55599f85-ce41-4283-9e1a-a3a7b0dc8adf)
 
 Ahora mismo tenemos que extraer el archivo de traducción.
 En este punto vamos a referirnos a él, como "archivo de localización", para extraerlo podemos hacerlo haciéndole clic en "Extraer traducción".
