@@ -25,10 +25,10 @@ Para editar este archivo, necesitas una de estas herramienta de edición de text
 * `Bloc de notas` (funciona, pero no es tan cómodo).
 
 Cuando abras el archivo .hjson, verás algo parecido a esto:
-![3- Archivo de localización usando extraer traducción](https://github.com/user-attachments/assets/d70cb7a0-c095-46fe-ae11-50518d95341b)
 
 ```hjson
 #This file automatically update with entries for new content after a build and reload.
+
 TownNPCMood: {
 	MasterChef: {
 		// Content: I can cook here so I'm fine.
