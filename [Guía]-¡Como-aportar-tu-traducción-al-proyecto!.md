@@ -75,7 +75,7 @@ Scan: " scanned..." → Scan: " escaneado..."
 ```
 
 
-## Añadiendo una traducción
+## Añadiendo una traducción al proyecto
 Una vez que hayas completado tu traducción, lo siguiente es agregar la traducción al proyecto.
 Para ello, toma tu archivo de localización es-ES ya editado:
 
