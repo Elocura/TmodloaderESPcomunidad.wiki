@@ -73,8 +73,10 @@ normalmente acompañados de unas comillas
 ```hjson
 Scan: " scanned..." → Scan: " escaneado..."
 ```
-[![Ver video](https://files.catbox.moe/rjervi.mp4)
-
+<video width="720" controls>
+  <source src="https://files.catbox.moe/rjervi.mp4" type="video/mp4">
+  Tu navegador no soporta video.
+</video>
 
 ## Añadiendo una traducción al proyecto
 Una vez que hayas terminado de traducir tu archivo .hjson, el siguiente paso es agregarlo al repositorio del proyecto para que sea parte oficial del mod.
