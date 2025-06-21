@@ -73,6 +73,7 @@ normalmente acompañados de unas comillas
 ```hjson
 Scan: " scanned..." → Scan: " escaneado..."
 ```
+https://files.catbox.moe/rjervi.mp4
 
 
 ## Añadiendo una traducción al proyecto
