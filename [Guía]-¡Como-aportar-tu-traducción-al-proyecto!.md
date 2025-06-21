@@ -76,12 +76,17 @@ Scan: " scanned..." → Scan: " escaneado..."
 
 
 ## Añadiendo una traducción al proyecto
-Una vez que hayas completado tu traducción, lo siguiente es agregar la traducción al proyecto.
+Una vez que hayas terminado de traducir tu archivo .hjson, el siguiente paso es agregarlo al repositorio del proyecto para que sea parte oficial del mod.
 Para ello, toma tu archivo de localización es-ES ya editado:
 
 ![ArchivoTraducción](https://github.com/user-attachments/assets/afd8b0b0-70b3-4e2f-829d-baa624153fcc)
 
-Luego colócalo dentro de la carpeta [Localization](https://github.com/Elocura/TmodloaderESPcomunidad/tree/main/TmodloaderESPcomunidad/Localization)
+Entra a la carpeta [Localization](https://github.com/Elocura/TmodloaderESPcomunidad/tree/main/TmodloaderESPcomunidad/Localization) del proyecto.
+Allí verás otras traducciones organizadas por nombre de mod.
+Si estás usando GitHub en el navegador, haz clic en el botón "Add file" → "Upload files".
+Luego arrastra tu archivo .hjson o selecciónalo
+Finalmente, baja hasta el final de la página y haz clic en "Commit changes" para guardar.
+
 
 Y bien, solo queda esperar la [revisión](https://github.com/Elocura/TmodloaderESPcomunidad/wiki/%5BGuia%5D-%C2%A1Como-aportar-tu-traducci%C3%B3n-al-proyecto!#revisi%C3%B3n-de-tu-aporte)
 
