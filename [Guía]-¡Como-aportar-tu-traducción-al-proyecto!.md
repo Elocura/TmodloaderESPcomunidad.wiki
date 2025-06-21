@@ -27,6 +27,15 @@ Para editar este archivo, necesitas una de estas herramienta de edición de text
 Cuando abras el archivo .hjson, verás algo parecido a esto:
 ![3- Archivo de localización usando extraer traducción](https://github.com/user-attachments/assets/d70cb7a0-c095-46fe-ae11-50518d95341b)
 
+```hjson
+#This file automatically update with entries for new content after a build and reload.
+TownNPCMood: {
+	MasterChef: {
+		// Content: I can cook here so I'm fine.
+		// NoHome: When I came here I expected a house with a table and a chair.
+		// LoveSpace: It's lovely not having donkeys all around me.
+```
+
 ¡No te asustes! Ahora te explicamos cómo leerlo y qué puedes (y no puedes) modificar.
 En el archivo verás frases en inglés y muchas líneas con símbolos como llaves `{}` o corchetes `[]`. Es importante saber esto:
 
