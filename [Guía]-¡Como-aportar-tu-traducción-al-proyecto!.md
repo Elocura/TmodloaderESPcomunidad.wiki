@@ -16,7 +16,7 @@ Al usar la opción "Extraer traducción" se creara un archivo .hjson y se nos ab
 
 ![image](https://github.com/user-attachments/assets/3f89e539-b0c7-41f8-8f6c-700cfafabb02)
 
-Como recomendación, guarda la versión en ingles para que luego se pueda comparar si el mod se actualiza
+**Como recomendación, guarda la versión en ingles. Esto ayudará a actualizar la traducción fácilmente si el mod cambia en el futuro.**
 
 ## Empezando la traducción
 Para editar este archivo, necesitas una de estas herramienta de edición de texto.
