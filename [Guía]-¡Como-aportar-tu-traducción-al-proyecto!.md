@@ -39,7 +39,7 @@ TownNPCMood: {
 ¡No te asustes! Ahora te explicamos cómo leerlo y qué puedes (y no puedes) modificar.
 En el archivo verás frases en inglés y muchas líneas con símbolos como llaves `{}` o corchetes `[]`. Es importante saber esto:
 
-##  ⚠ ¿Qué NO se debe cambiar? ⚠
+##  ⚠¿Qué NO se debe cambiar?⚠
 Al momento de traducir, hay ciertos elementos que **no deben ser modificados**, ya que son esenciales para que la traducción funcione correctamente:
 
 * **Lo que esta antes de los dos puntos `:`**
