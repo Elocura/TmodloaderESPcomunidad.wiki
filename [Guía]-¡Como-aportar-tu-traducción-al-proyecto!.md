@@ -87,7 +87,7 @@ Luego arrastra tu archivo .hjson o selecciónalo
 Finalmente, baja hasta el final de la página y haz clic en "Commit changes" para guardar.
 
 
-Y bien, solo queda esperar la [revisión](https://github.com/Elocura/TmodloaderESPcomunidad/wiki/%5BGuia%5D-%C2%A1Como-aportar-tu-traducci%C3%B3n-al-proyecto!#revisi%C3%B3n-de-tu-aporte)
+Y bien, solo queda esperar la [revisión](https://github.com/Elocura/TmodloaderESPcomunidad/wiki/%5BGu%C3%ADa%5D-%C2%A1Como-aportar-tu-traducci%C3%B3n-al-proyecto!#revisi%C3%B3n-de-tu-aporte)
 
 ## Editando/corrigiendo una traducción existente
 Esto es muy sencillo. Solo tienes que ir al apartado [Localization](https://github.com/Elocura/TmodloaderESPcomunidad/tree/main/TmodloaderESPcomunidad/Localization) 
@@ -102,6 +102,7 @@ Ten en cuenta el que no se puede cambiar
 ## Revisión de tu aporte
 En este apartado revisamos la calidad de tu traducción y qué cosas podrían ajustarse al momento de su publicación.
 No nos importa si usas herramientas como traductores, siempre y cuando la relación entre elementos sea coherente.
+Ten en cuenta el que NO se debe cambiar.
 
 Por ejemplo: si un ítem se llama Dulce helado, pero luego un NPC lo menciona como Caramelo helado, aunque signifiquen lo mismo, puede generar confusión en el jugador.
 
