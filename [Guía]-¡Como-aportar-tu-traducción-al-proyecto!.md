@@ -103,7 +103,7 @@ Ten en cuenta el que no se puede cambiar
 En este apartado revisamos la calidad de tu traducción y qué cosas podrían ajustarse al momento de su publicación.
 No nos importa si usas herramientas como traductores, siempre y cuando la relación entre elementos sea coherente.
 
-Ten en cuenta el [que NO se debe cambiar](https://github.com/Elocura/TmodloaderESPcomunidad/wiki/%5BGu%C3%ADa%5D-%C2%A1Como-aportar-tu-traducci%C3%B3n-al-proyecto!#revisi%C3%B3n-de-tu-aporte).
+Ten en cuenta el [que NO se debe cambiar](https://github.com/Elocura/TmodloaderESPcomunidad/wiki/%5BGu%C3%ADa%5D-%C2%A1Como-aportar-tu-traducci%C3%B3n-al-proyecto!#qu%C3%A9-no-se-debe-cambiar).
 
 Por ejemplo: si un ítem se llama Dulce helado, pero luego un NPC lo menciona como Caramelo helado, aunque signifiquen lo mismo, puede generar confusión en el jugador.
 
