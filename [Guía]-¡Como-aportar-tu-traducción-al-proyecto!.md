@@ -86,7 +86,7 @@ Si estás usando GitHub en el navegador, haz clic en el botón "Add file" → "U
 Luego arrastra tu archivo .hjson o selecciónalo
 Finalmente, baja hasta el final de la página y haz clic en "Commit changes" para guardar.
 
-Otro metodo seria enviar tu aporte por discord si se te complica por aqui. [Invitación a nuestro servidor de discord](https://discord.gg/zGNTc8cUr3)
+Otro método seria enviar tu aporte por discord si se te complica por aquí. [Invitación a nuestro servidor de discord](https://discord.gg/zGNTc8cUr3)
 
 Y bien, solo queda esperar la [revisión](https://github.com/Elocura/TmodloaderESPcomunidad/wiki/%5BGu%C3%ADa%5D-%C2%A1Como-aportar-tu-traducci%C3%B3n-al-proyecto!#revisi%C3%B3n-de-tu-aporte)
 
@@ -96,13 +96,13 @@ hacer clic en cualquier traducción, y dentro verás unos íconos como estos:
 
 ![image](https://github.com/user-attachments/assets/1d64f49e-830c-4b60-bb67-ce831cd323cc)
 
-El ícono marcado en rojo es el que nos interesa. Al editar, no debería costarte mucho manejarte, ya que es muy similar a usar Visual Studio, Notepad++ o incluso el Bloc de notas.
+El ícono marcado en rojo es el que nos interesa. Al editar, no te debería costar mucho manejarte, ya que es muy similar a usar Visual Studio, Notepad++ o incluso el Bloc de notas.
 
 Ten en cuenta el que no se puede cambiar
 
 ## Revisión de tu aporte
 En este apartado revisamos la calidad de tu traducción y qué cosas podrían ajustarse al momento de su publicación.
-No nos importa si usas herramientas como traductores, siempre y cuando la relación entre elementos sea coherente.
+No nos importa si usas herramientas como traductores, siempre y cuando la relación entre elementos sea coherente, con una traducción mejor posible.
 
 Ten en cuenta el [que NO se debe cambiar](https://github.com/Elocura/TmodloaderESPcomunidad/wiki/%5BGu%C3%ADa%5D-%C2%A1Como-aportar-tu-traducci%C3%B3n-al-proyecto!#qu%C3%A9-no-se-debe-cambiar).
 
