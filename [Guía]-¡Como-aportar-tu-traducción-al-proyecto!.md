@@ -86,6 +86,7 @@ Si estás usando GitHub en el navegador, haz clic en el botón "Add file" → "U
 Luego arrastra tu archivo .hjson o selecciónalo
 Finalmente, baja hasta el final de la página y haz clic en "Commit changes" para guardar.
 
+Otro metodo seria enviar tu aporte por discord si se te complica por aqui. [Invitación a nuestro servidor de discord](https://discord.gg/zGNTc8cUr3)
 
 Y bien, solo queda esperar la [revisión](https://github.com/Elocura/TmodloaderESPcomunidad/wiki/%5BGu%C3%ADa%5D-%C2%A1Como-aportar-tu-traducci%C3%B3n-al-proyecto!#revisi%C3%B3n-de-tu-aporte)
 
